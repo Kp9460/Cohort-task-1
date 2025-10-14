@@ -1,0 +1,169 @@
+@font-face {
+    font-family: normal;
+    src: url(./Archivo.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #e6e6e677;
+}
+
+header{
+    height: 200px;
+    width: 100%;
+    background-color:  rgb(0, 0, 0);
+}
+
+h1{
+    font-size: 50px;
+    padding-top: 60px;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+h2{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 200;
+}
+
+#about-page{
+    height: 170px;
+    width: 85%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin : 0px 100px ;
+    border-radius: 5px;
+}
+
+#about-page>h3{
+    font-size: 23px;
+    padding-top: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+p{
+    font-size: 18px;
+    padding: 12px 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#education-page{
+    height: 210px;
+    width: 85%;
+    background-color: rgba(143, 197, 229, 0.527);
+    text-align: center;
+    margin : 0px 100px ;
+    border-radius: 5px;
+}
+
+.edu{
+    height: 40px;
+    width: 70%;
+    background-color: rgb(236, 236, 236);
+    margin-left: 170px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+#education-page>h3{
+    font-size: 22px;
+    padding: 40px 0px 10px 0px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+.edu h4{
+    font-size: 16px;
+    padding-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 200;
+}
+
+#skills-page{
+    height: 320px;
+    width: 85%;
+    background-color: rgba(226, 224, 121, 0.479);
+    text-align: center;
+    margin : 0px 100px ;
+    border-radius: 5px;
+}
+#skills-page>h3{
+    font-size: 22px;
+    padding: 50px 0px 6px 0px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+#skills-page>.edu{
+    height: 40px;
+    width: 50%;
+    background-color: rgb(218, 209, 209);
+    margin-left: 285px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+#skills-page>.edu>h4{
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+#project-page{
+    height: 270px;
+    width: 85%;
+    background-color: rgba(139, 94, 179, 0.342);
+    text-align: center;
+    margin : 0px 100px ;
+    border-radius: 5px;
+}
+#project-page>h3{
+    font-size: 22px;
+    padding: 50px 0px 6px 0px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+#contact-page{
+    height: 270px;
+    width: 85%;
+    background-color: rgba(123, 231, 199, 0.616);
+    text-align: center;
+    margin : 0px 100px ;
+    border-radius: 5px;
+}
+#contact-page>h3{
+    font-size: 22px;
+    padding: 50px 0px 6px 0px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: normal;
+}
+
+footer{
+    height: 70px;
+    width: 100%;
+    background-color:  rgb(0, 0, 0);
+}
+h5{
+    font-size: 12px;
+    color: white;
+    text-align: center;
+    padding-top: 26px;
+    font-family: normal;
+}
